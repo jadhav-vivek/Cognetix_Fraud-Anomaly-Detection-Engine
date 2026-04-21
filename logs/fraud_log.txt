@@ -1,0 +1,29 @@
+
+--- 2026-04-21 15:43:22.119829 ---
+Transaction 2 flagged: Foreign Transaction
+Transaction 3 flagged: High Amount
+Transaction 4 flagged: High Amount, Foreign Transaction
+Transaction 5 flagged: Failed Transaction
+Transaction 6 flagged: High Amount, Foreign Transaction
+
+--- 2026-04-21 15:44:59.540133 ---
+Transaction 2 flagged: Foreign Transaction
+Transaction 3 flagged: High Amount
+Transaction 4 flagged: High Amount, Foreign Transaction
+Transaction 5 flagged: Failed Transaction
+Transaction 6 flagged: High Amount, Foreign Transaction
+Transaction 8 flagged: High Amount
+Transaction 9 flagged: Failed Transaction
+Transaction 10 flagged: High Amount, Foreign Transaction
+Transaction 12 flagged: High Amount, Foreign Transaction
+Transaction 14 flagged: High Amount, Foreign Transaction
+Transaction 15 flagged: Failed Transaction
+Transaction 17 flagged: High Amount, Foreign Transaction
+Transaction 19 flagged: High Amount
+Transaction 20 flagged: Failed Transaction
+Transaction 21 flagged: High Amount, Foreign Transaction
+Transaction 23 flagged: High Amount, Foreign Transaction
+Transaction 25 flagged: High Amount
+Transaction 26 flagged: Failed Transaction
+Transaction 27 flagged: High Amount, Foreign Transaction
+Transaction 29 flagged: High Amount
